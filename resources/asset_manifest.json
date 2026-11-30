@@ -1,0 +1,76 @@
+{
+  "project": "SAM Preparation",
+  "version": "1.0.0",
+  "visual_assets": "Original geometric artwork generated for this project; no stock imagery.",
+  "audio_asset": "Original additive-synthesis chime generated with Python wave/math; no samples.",
+  "font": {
+    "name": "Cairo",
+    "file": "fonts/Cairo.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/cairo/Cairo%5Bslnt%2Cwght%5D.ttf",
+    "license_file": "fonts/OFL.txt",
+    "license": "SIL Open Font License 1.1",
+    "license_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/cairo/OFL.txt"
+  },
+  "files": {
+    "audio/splash.wav": {
+      "bytes": 499244,
+      "sha256": "fad5d785f0c57c3a932a4a23f8262d273ddd7c9cc842350cc38b50a9ea60d651"
+    },
+    "fonts/Cairo.ttf": {
+      "bytes": 599548,
+      "sha256": "667c987182391c91f4e57a2f455b1794fb5e3ee6ca4ef3383e86bb690fa9c964"
+    },
+    "fonts/OFL.txt": {
+      "bytes": 4473,
+      "sha256": "a4554e1799d42e1405924b61eb0e0722ae1623b1f1f07f995348f96c496362a9"
+    },
+    "icons/sam.ico": {
+      "bytes": 85196,
+      "sha256": "30f81884853eb8e5e9950cc91b3a63621c0e9f69eb5dee1aeeeaee54d7f9afbb"
+    },
+    "images/sam_banner.png": {
+      "bytes": 45205,
+      "sha256": "2111e2d619f875aec46b7404b139c4784a990670f31f43e7479a61294e13cb9a"
+    },
+    "images/sam_icon_128.png": {
+      "bytes": 18331,
+      "sha256": "4799b2d194513bbd861ccfee3c6ad954997af43691bd32ad189a9b8e7d84d0a8"
+    },
+    "images/sam_icon_16.png": {
+      "bytes": 890,
+      "sha256": "e9ba19ce9d88e8408ba6b58c00e2dc346798d92ef685a750742ebbbcd734e308"
+    },
+    "images/sam_icon_24.png": {
+      "bytes": 1661,
+      "sha256": "806d84a2e1fca1fa4b5ee56f7fe134db0847e7bdbf0176415d223912cae08724"
+    },
+    "images/sam_icon_256.png": {
+      "bytes": 45242,
+      "sha256": "f5bc113b807d31bc018a8f8f7ef845a857bebc8dba3aade877beb6259812522b"
+    },
+    "images/sam_icon_32.png": {
+      "bytes": 2570,
+      "sha256": "b116276088475d7e13d122277a37789c5201987dd92f791fbb219aa618b09096"
+    },
+    "images/sam_icon_48.png": {
+      "bytes": 4700,
+      "sha256": "6cfbf63528002f7bee75408b78d5e65a83ea57025ad0d3f106e83eb2d33e0842"
+    },
+    "images/sam_icon_64.png": {
+      "bytes": 7156,
+      "sha256": "3cceb6bc4a5d275c025acef6604c957ece699622b2fb48f3b9dd6a4a8a7d1d95"
+    },
+    "images/sam_logo.png": {
+      "bytes": 101568,
+      "sha256": "391c19160fe9b2c5a5ffdb1cfca5c3f2745ac93a55a96f3a78cfbba733f48956"
+    },
+    "images/sam_logo.svg": {
+      "bytes": 2729,
+      "sha256": "2ed7a12a7b192974798c90cf5e7a432aafce840fe1dbc4b30984c0cb654abb80"
+    },
+    "images/sam_splash.png": {
+      "bytes": 119756,
+      "sha256": "9727e80838ac2a00ff1f25f79ea28c7c70e17170c44cd4da057877a228ee37d2"
+    }
+  }
+}

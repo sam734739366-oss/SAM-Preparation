@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">SAM Preparation</title>
+  <desc id="desc">Original navy and gold geometric SAM monogram</desc>
+  <defs>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#142d48"/>
+      <stop offset="0.55" stop-color="#081426"/>
+      <stop offset="1" stop-color="#030b16"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a67423"/>
+      <stop offset="0.28" stop-color="#f7e3a2"/>
+      <stop offset="0.52" stop-color="#c99637"/>
+      <stop offset="0.78" stop-color="#ffe79e"/>
+      <stop offset="1" stop-color="#a67423"/>
+    </linearGradient>
+    <radialGradient id="sheen" cx="0.35" cy="0.2" r="0.85">
+      <stop offset="0" stop-color="#4d7194" stop-opacity="0.32"/>
+      <stop offset="0.6" stop-color="#0d2138" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="tile"><rect x="24" y="24" width="976" height="976" rx="204"/></clipPath>
+  </defs>
+  <rect x="24" y="24" width="976" height="976" rx="204" fill="url(#navy)"/>
+  <g clip-path="url(#tile)">
+    <rect x="24" y="24" width="976" height="976" fill="url(#sheen)"/>
+    <g fill="none" stroke="#7994ad" stroke-opacity="0.08">
+      <circle cx="512" cy="512" r="350"/>
+      <circle cx="512" cy="512" r="420"/>
+      <path d="M80 780L944 244M80 640L944 104"/>
+    </g>
+    <g fill="#e7bd62" opacity="0.32">
+      <circle cx="188" cy="230" r="5"/><circle cx="846" cy="268" r="4"/>
+      <circle cx="792" cy="788" r="6"/><circle cx="272" cy="808" r="3"/>
+      <circle cx="884" cy="560" r="3"/><circle cx="146" cy="548" r="4"/>
+    </g>
+  </g>
+  <rect x="55" y="55" width="914" height="914" rx="174" fill="none" stroke="url(#gold)" stroke-width="7"/>
+  <rect x="79" y="79" width="866" height="866" rx="148" fill="none" stroke="#d8af54" stroke-opacity="0.28" stroke-width="2"/>
+  <g fill="none" stroke="url(#gold)" stroke-linecap="square" stroke-linejoin="round" filter="url(#glow)">
+    <path d="M228 282H474V390H326V472H512V580H326V686H228Z" stroke-width="62"/>
+    <path d="M490 686L606 282H660L720 686M550 560H660" stroke-width="58"/>
+    <path d="M780 686V302L855 500L930 302V686" stroke-width="58"/>
+  </g>
+  <path d="M300 246H724" stroke="#fff0bb" stroke-opacity="0.58" stroke-width="3"/>
+</svg>
